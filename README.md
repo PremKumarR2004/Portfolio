@@ -1,4 +1,4 @@
-# Alex Rivera — Glassmorphism Developer Portfolio
+# Prem Kumar R — Glassmorphism Developer Portfolio
 
 A multi-page developer portfolio built with pure **HTML5, CSS3, and Vanilla JavaScript** featuring a **Dark Purple + Blue Neon Glassmorphism** theme, **3D perspective tilt cards**, and an interactive **3D particle constellation canvas**.
 
