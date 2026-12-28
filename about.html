@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="About Alex Rivera — Career objective, education, and software development background." />
+  <title>About Me | Prem Kumar R Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="cyber-grid" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Prem<span class="gradient-text">Kumar R</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-header" data-reveal>
+      <div class="section-badge">
+        <span class="dot"></span>
+        <span>About Me</span>
+      </div>
+      <h1 class="page-title">Engineering <span class="gradient-text">Purpose &amp; Story</span></h1>
+      <p class="page-subtitle">
+        Bridging resilient backend engineering with intuitive, human-centered web interfaces.
+      </p>
+    </header>
+
+    <!-- Career Objective + Profile Snapshot -->
+    <section class="grid-2" style="margin-bottom:2.25rem;">
+      <article class="glass-card" data-tilt data-reveal>
+        <div class="card-icon">01</div>
+        <h2 class="card-title">Career Objective</h2>
+        <p class="card-desc" style="margin-bottom:1rem;">
+          To contribute as a Full-Stack or Backend Software Engineer in an innovative engineering team
+          where I can design scalable web applications, optimize relational SQL databases, and deliver
+          clean, maintainable code using <strong>Python, Django, Java, and modern JavaScript</strong>.
+        </p>
+        <p class="card-desc">
+          I thrive on solving real-world system bottlenecks—turning complex requirements into fast,
+          well-tested, and accessible software products.
+        </p>
+      </article>
+
+      <article class="glass-card" data-tilt data-reveal>
+        <div class="card-icon">02</div>
+        <h2 class="card-title">Background &amp; Education</h2>
+        <p class="card-desc" style="margin-bottom:1rem;">
+          I hold a <strong>B.E in Computer Science &amp; Engineering</strong> (CGPA 7.59/10) from
+          Sathyabama Institute of Science and Technology. During university, I built full-stack platforms, mentored
+          peers in Data Structures &amp; Algorithms, and completed backend engineering internships.
+        </p>
+        <div class="btn-group" style="margin-top:1.2rem;">
+          <a href="education.html" class="btn btn-glass btn-sm">Full Academic Details &rarr;</a>
+          <a href="resume.html" class="btn btn-neon btn-sm">View Resume</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="grid-3" style="margin-bottom:3rem;">
+      <div class="glass-card" data-tilt data-reveal>
+        <div class="tech-pill blue" style="margin-bottom:0.85rem;">Backend Systems</div>
+        <h3 class="card-title">Clean API Design</h3>
+        <p class="card-desc">
+          Designing RESTful APIs in Django and Python with structured validation, authentication, and
+          predictable error handling.
+        </p>
+      </div>
+      <div class="glass-card" data-tilt data-reveal>
+        <div class="tech-pill" style="margin-bottom:0.85rem;">Database Modeling</div>
+        <h3 class="card-title">SQL Performance</h3>
+        <p class="card-desc">
+          Writing normalized schemas, indexed queries, and transactional SQL operations across
+          PostgreSQL and MySQL.
+        </p>
+      </div>
+      <div class="glass-card" data-tilt data-reveal>
+        <div class="tech-pill blue" style="margin-bottom:0.85rem;">Interactive UI</div>
+        <h3 class="card-title">Responsive Craft</h3>
+        <p class="card-desc">
+          Building accessible, responsive layouts with semantic HTML5, modern CSS glassmorphism, and
+          modular vanilla JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section data-reveal>
+      <h2 class="page-title" style="font-size:1.9rem; margin-bottom:1.75rem;">
+        Developer <span class="gradient-text">Journey</span>
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item glass-card" data-tilt data-tilt-strength="5">
+          <span class="timeline-dot"></span>
+          <span class="timeline-date">2025 &ndash; 2026</span>
+          <h3 class="card-title">Full-Stack Portfolio &amp; Open-Source Projects</h3>
+          <p class="card-desc">
+            Architected multi-service Django + PostgreSQL web platforms and Java backend utilities,
+            focusing on automated testing, clean UI systems, and deployment readiness.
+          </p>
+        </div>
+
+        <div class="timeline-item glass-card" data-tilt data-tilt-strength="5">
+          <span class="timeline-dot"></span>
+          <span class="timeline-date">Summer 2025</span>
+          <h3 class="card-title">Backend Engineering Intern &mdash; CloudPulse Labs</h3>
+          <p class="card-desc">
+            Built Django REST endpoints, optimized slow SQL reporting queries by 38%, and collaborated
+            in agile sprints with senior engineers.
+          </p>
+        </div>
+
+        <div class="timeline-item glass-card" data-tilt data-tilt-strength="5">
+          <span class="timeline-dot"></span>
+          <span class="timeline-date">2022 &ndash; 2026</span>
+          <h3 class="card-title">B.Tech in Computer Science &amp; Engineering</h3>
+          <p class="card-desc">
+            Completed core coursework in Data Structures, Algorithms, Object-Oriented Programming in
+            Java, Database Management Systems (SQL), Operating Systems, and Web Technologies.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">&copy; 2026 Alex Rivera. Built with HTML, CSS &amp; JavaScript.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="education.html">Education</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Certifications, Internships, and Technical Achievements of Alex Rivera." />
+  <title>Certifications | Prem Kumar R Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="cyber-grid" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Prem<span class="gradient-text">Kumar R</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="certifications.html" class="nav-link active" aria-current="page">Certifications</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-header" data-reveal>
+      <div class="section-badge">
+        <span class="dot"></span>
+        <span>Credentials &amp; Milestones</span>
+      </div>
+      <h1 class="page-title">Certifications, <span class="gradient-text">Internships &amp; Awards</span></h1>
+      <p class="page-subtitle">
+        Verified courses, industry software internships, and competitive engineering achievements.
+      </p>
+    </header>
+
+    <div class="filter-bar" data-filter-group=".cert-item" role="group" aria-label="Filter credentials">
+      <button class="filter-btn active" type="button" data-filter="all">All Credentials</button>
+      <button class="filter-btn" type="button" data-filter="internship">Internships</button>
+      <button class="filter-btn" type="button" data-filter="course">Courses</button>
+      <button class="filter-btn" type="button" data-filter="achievement">Achievements</button>
+    </div>
+
+    <section class="grid-3">
+      <!-- Internship 1 -->
+      <article class="glass-card filter-item cert-item" data-category="internship" data-tilt data-reveal>
+        <div class="tech-pill blue" style="margin-bottom:0.85rem;">Internship &bull; Summer 2025</div>
+        <h2 class="card-title">Software Backend Intern</h2>
+        <p style="color:var(--purple-400); font-size:0.9rem; font-weight:600; margin-bottom:0.6rem;">CloudPulse Labs</p>
+        <p class="card-desc">
+          Built production Django REST endpoints, automated pytest regression suites, and optimized PostgreSQL analytics
+          queries.
+        </p>
+        <ul class="detail-list" style="margin-bottom:1.2rem;">
+          <li>Reduced dashboard query latency by 38%</li>
+          <li>Shipped 14+ reviewed pull requests</li>
+        </ul>
+        <button type="button" class="btn btn-glass btn-sm" data-modal-trigger data-badge="Internship Certificate"
+          data-title="Backend Engineering Internship — CloudPulse Labs"
+          data-desc="Completed a 12-week software engineering internship focusing on Python, Django REST Framework, and relational SQL performance."
+          data-points="Duration: May 2025 – August 2025 (12 Weeks)|Delivered role-based API authorization and CSV export pipelines.|Received 'Exceeds Expectations' final mentor evaluation."
+          data-tags="Python, Django, DRF, PostgreSQL, Git">View Details</button>
+      </article>
+
+      <!-- Internship 2 -->
+      <article class="glass-card filter-item cert-item" data-category="internship" data-tilt data-reveal>
+        <div class="tech-pill blue" style="margin-bottom:0.85rem;">Internship &bull; Winter 2024</div>
+        <h2 class="card-title">Web Developer Intern</h2>
+        <p style="color:var(--purple-400); font-size:0.9rem; font-weight:600; margin-bottom:0.6rem;">PixelForge Digital
+        </p>
+        <p class="card-desc">
+          Developed responsive landing pages and interactive JavaScript dashboard widgets using semantic HTML5 and
+          modern CSS.
+        </p>
+        <ul class="detail-list" style="margin-bottom:1.2rem;">
+          <li>Improved Lighthouse accessibility score to 98</li>
+          <li>Built reusable CSS component library</li>
+        </ul>
+        <button type="button" class="btn btn-glass btn-sm" data-modal-trigger data-badge="Internship Certificate"
+          data-title="Web Developer Internship — PixelForge Digital"
+          data-desc="8-week frontend & UI engineering internship building accessible, responsive web interfaces."
+          data-points="Duration: Dec 2024 – Jan 2025 (8 Weeks)|Converted Figma prototypes into pixel-accurate HTML/CSS/JS pages.|Collaborated with backend team on REST API integration."
+          data-tags="HTML5, CSS3, JavaScript, Responsive UI">View Details</button>
+      </article>
+
+      <!-- Course 1 -->
+      <article class="glass-card filter-item cert-item" data-category="course" data-tilt data-reveal>
+        <div class="tech-pill" style="margin-bottom:0.85rem;">Course &bull; 2025</div>
+        <h2 class="card-title">Python &amp; Django Full-Stack Specialization</h2>
+        <p style="color:var(--purple-400); font-size:0.9rem; font-weight:600; margin-bottom:0.6rem;">Coursera / Meta
+          Back-End Track</p>
+        <p class="card-desc">
+          Comprehensive training covering Python, Django MTV &amp; DRF APIs, relational SQL databases, and web security.
+        </p>
+        <ul class="detail-list" style="margin-bottom:1.2rem;">
+          <li>Credential ID: PYDJ-2025-8841</li>
+          <li>Capstone: Multi-user SaaS API</li>
+        </ul>
+        <button type="button" class="btn btn-glass btn-sm" data-modal-trigger data-badge="Verified Course"
+          data-title="Python & Django Full-Stack Specialization"
+          data-desc="Hands-on specialization covering backend engineering, Django ORM, authentication, and REST API testing."
+          data-points="Credential ID: PYDJ-2025-8841|Completed 6 graded projects with 98% average score.|Mastered ORM query optimization and token auth."
+          data-tags="Python, Django, REST APIs, SQL">Verify Credential</button>
+      </article>
+
+      <!-- Course 2 -->
+      <article class="glass-card filter-item cert-item" data-category="course" data-tilt data-reveal>
+        <div class="tech-pill" style="margin-bottom:0.85rem;">Course &bull; 2024</div>
+        <h2 class="card-title">Java Programming &amp; Software Design</h2>
+        <p style="color:var(--purple-400); font-size:0.9rem; font-weight:600; margin-bottom:0.6rem;">Duke / Oracle
+          Academy</p>
+        <p class="card-desc">
+          Object-oriented architecture, Java Collections, exception handling, unit testing, and relational JDBC
+          persistence.
+        </p>
+        <ul class="detail-list" style="margin-bottom:1.2rem;">
+          <li>Credential ID: JAVA-SE-4410</li>
+          <li>Focus: Clean OOP &amp; DSA</li>
+        </ul>
+        <button type="button" class="btn btn-glass btn-sm" data-modal-trigger data-badge="Verified Course"
+          data-title="Java Programming & Software Design"
+          data-desc="Focused on scalable OOP patterns, collections performance, and database connectivity in Java."
+          data-points="Credential ID: JAVA-SE-4410|Implemented multithreaded task queues and JDBC repositories.|Completed 40+ algorithmic coding labs."
+          data-tags="Java, OOP, Collections, JDBC">Verify Credential</button>
+      </article>
+
+      <!-- Course 3 -->
+      <article class="glass-card filter-item cert-item" data-category="course" data-tilt data-reveal>
+        <div class="tech-pill" style="margin-bottom:0.85rem;">Course &bull; 2024</div>
+        <h2 class="card-title">Relational Databases &amp; SQL Mastery</h2>
+        <p style="color:var(--purple-400); font-size:0.9rem; font-weight:600; margin-bottom:0.6rem;">Stanford Online /
+          SQL Track</p>
+        <p class="card-desc">
+          Deep dive into database normalization, B-tree indexing, subqueries, CTEs, window functions, and query plans.
+        </p>
+        <ul class="detail-list" style="margin-bottom:1.2rem;">
+          <li>Credential ID: SQL-ADV-9102</li>
+          <li>99th percentile lab completion</li>
+        </ul>
+        <button type="button" class="btn btn-glass btn-sm" data-modal-trigger data-badge="Verified Course"
+          data-title="Relational Databases & SQL Mastery"
+          data-desc="Intensive coursework in relational algebra, schema design, PostgreSQL tuning, and transaction isolation."
+          data-points="Credential ID: SQL-ADV-9102|Designed 3NF schemas and complex analytical CTE queries.|Analyzed EXPLAIN plans to eliminate full-table scans."
+          data-tags="SQL, PostgreSQL, Schema Design, Indexing">Verify Credential</button>
+      </article>
+
+      <!-- Achievement 1 -->
+      <article class="glass-card filter-item cert-item" data-category="achievement" data-tilt data-reveal>
+        <div class="tech-pill blue" style="margin-bottom:0.85rem;">Achievement &bull; 2025</div>
+        <h2 class="card-title">1st Place &mdash; Campus FinTech Hackathon</h2>
+        <p style="color:var(--purple-400); font-size:0.9rem; font-weight:600; margin-bottom:0.6rem;">Apex TechFest (48
+          Teams)</p>
+        <p class="card-desc">
+          Led a 3-person team to build an automated expense reconciliation engine in 24 hours using Django, SQL, and
+          JavaScript.
+        </p>
+        <ul class="detail-list" style="margin-bottom:1.2rem;">
+          <li>Best Backend Architecture Award</li>
+          <li>Top score in live scalability demo</li>
+        </ul>
+        <button type="button" class="btn btn-glass btn-sm" data-modal-trigger data-badge="Achievement"
+          data-title="1st Place — Campus FinTech Hackathon 2025"
+          data-desc="Awarded 1st overall among 48 competing engineering teams for technical execution and live product reliability."
+          data-points="Built real-time receipt parser and SQL ledger sync in 24 hours.|Handled API design, database schema, and live deployment.|Won Best Backend Architecture special jury prize."
+          data-tags="Hackathon Winner, Django, SQL, JavaScript">View Award</button>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="detail-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <div class="section-badge" style="margin-bottom:0.6rem;">
+            <span class="dot"></span>
+            <span data-modal-badge>Credential</span>
+          </div>
+          <h2 id="modal-title" class="card-title" style="font-size:1.45rem;" data-modal-title>Title</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="card-desc" data-modal-desc style="margin-bottom:1rem;"></p>
+      <ul class="detail-list" data-modal-list style="margin-bottom:1.25rem;"></ul>
+      <div class="skill-tags" data-modal-tags style="margin-bottom:1.5rem;"></div>
+      <div class="btn-group" data-modal-actions></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">&copy; 2026 Alex Rivera. Built with HTML, CSS &amp; JavaScript.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="education.html">Education</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

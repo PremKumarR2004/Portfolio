@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Contact Alex Rivera via Email, LinkedIn, GitHub, or the interactive contact form." />
+  <title>Contact | Prem Kumar R Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="cyber-grid" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Prem<span class="gradient-text">Kumar R</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-header" data-reveal>
+      <div class="section-badge">
+        <span class="dot"></span>
+        <span>Let's Collaborate</span>
+      </div>
+      <h1 class="page-title">Get In <span class="gradient-text">Touch</span></h1>
+      <p class="page-subtitle">
+        Open to full-time software engineering roles, internships, and exciting full-stack collaborations.
+      </p>
+    </header>
+
+    <section class="contact-grid">
+      <!-- Direct Channels: Email, LinkedIn, GitHub -->
+      <div class="contact-methods" data-reveal>
+        <div class="glass-card contact-channel" data-tilt data-tilt-strength="6">
+          <div class="contact-channel-left">
+            <div class="card-icon" style="margin-bottom:0;">@</div>
+            <div>
+              <h2 class="card-title" style="font-size:1.08rem; margin-bottom:0.15rem;">Email</h2>
+              <a href="mailto:premkumarr012004@gmail.com" class="contact-value">premkumarr012004@gmail.com</a>
+            </div>
+          </div>
+          <button type="button" class="btn btn-glass btn-sm" data-copy="premkumarr012004@gmail.com">Copy</button>
+        </div>
+
+        <div class="glass-card contact-channel" data-tilt data-tilt-strength="6">
+          <div class="contact-channel-left">
+            <div class="card-icon" style="margin-bottom:0;">in</div>
+            <div>
+              <h2 class="card-title" style="font-size:1.08rem; margin-bottom:0.15rem;">LinkedIn</h2>
+              <a href="https://www.linkedin.com/in/alexrivera-dev" target="_blank" rel="noopener noreferrer"
+                class="contact-value">
+                linkedin.com/in/alexrivera-dev
+              </a>
+            </div>
+          </div>
+          <a href="https://www.linkedin.com/in/alexrivera-dev" target="_blank" rel="noopener noreferrer"
+            class="btn btn-neon btn-sm">Open</a>
+        </div>
+
+        <div class="glass-card contact-channel" data-tilt data-tilt-strength="6">
+          <div class="contact-channel-left">
+            <div class="card-icon" style="margin-bottom:0;">GH</div>
+            <div>
+              <h2 class="card-title" style="font-size:1.08rem; margin-bottom:0.15rem;">GitHub</h2>
+              <a href="https://github.com/alexrivera-dev" target="_blank" rel="noopener noreferrer"
+                class="contact-value">
+                github.com/alexrivera-dev
+              </a>
+            </div>
+          </div>
+          <a href="https://github.com/alexrivera-dev" target="_blank" rel="noopener noreferrer"
+            class="btn btn-neon btn-sm">Follow</a>
+        </div>
+
+        <div class="glass-card" data-tilt data-tilt-strength="5">
+          <h3 class="card-title" style="font-size:1.1rem;">Response Availability</h3>
+          <p class="card-desc">
+            Typically replies within 24 hours. You can also download my
+            <a href="assets/resume.pdf" download="Alex_Rivera_Resume.pdf"
+              style="color:var(--cyan-soft); text-decoration:underline;">PDF resume</a>
+            directly.
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Contact Form -->
+      <div class="glass-card" data-reveal>
+        <h2 class="card-title" style="font-size:1.4rem; margin-bottom:0.35rem;">Send a Message</h2>
+        <p class="card-desc" style="margin-bottom:1.4rem;">
+          Fill out the form below to compose a direct inquiry.
+        </p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Jordan Taylor" required />
+            <span id="name-error" class="form-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="you@company.com" required />
+            <span id="email-error" class="form-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-control"
+              placeholder="Software Engineer Opportunity / Project Inquiry" required />
+            <span id="subject-error" class="form-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-control"
+              placeholder="Tell me about the role, project, or timeline..." required></textarea>
+            <span id="message-error" class="form-error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-neon" style="width:100%;">
+            Send Message &rarr;
+          </button>
+        </form>
+
+        <div id="form-status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">&copy; 2027 Prem Kumar R. Built with HTML, CSS &amp; JavaScript.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="education.html">Education</a>
+        <a href="resume.html">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
