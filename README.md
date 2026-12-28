@@ -27,4 +27,4 @@ Then open `http://localhost:8080` in your browser.
 
 - **Profile Photo**: Replace `assets/profile.svg` with your own photo (or update the `<img src="assets/profile.svg">` path in `index.html`).
 - **Resume PDF**: Replace `assets/resume.pdf` with your personal PDF resume.
-- **Personal Info & Links**: Update your name, email (`alex.rivera.dev@example.com`), GitHub, LinkedIn, projects, and education details directly in the HTML pages and `js/main.js`.
+- **Personal Info & Links**: Update your name, email (`premkumarr012004@gmail.com`), GitHub, LinkedIn, projects, and education details directly in the HTML pages and `js/main.js`.
