@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Developer Profile Portrait</title>
+  <desc id="desc">Stylized dark purple and blue neon developer avatar portrait</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12072b"/>
+      <stop offset="52%" stop-color="#22104d"/>
+      <stop offset="100%" stop-color="#071936"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="25%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="80%" cy="75%" r="60%">
+      <stop offset="0%" stop-color="#00d2ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00d2ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#00d2ff"/>
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1238"/>
+      <stop offset="100%" stop-color="#0d132b"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3cdb8"/>
+      <stop offset="100%" stop-color="#d9a58c"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e163d"/>
+      <stop offset="100%" stop-color="#0c081d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cosmic backdrop -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" fill="url(#purpleGlow)"/>
+  <rect width="512" height="512" fill="url(#blueGlow)"/>
+
+  <!-- Subtle futuristic grid -->
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <path d="M0 96H512M0 192H512M0 288H512M0 384H512"/>
+    <path d="M96 0V512M192 0V512M288 0V512M384 0V512"/>
+  </g>
+
+  <!-- Glowing halo behind portrait -->
+  <circle cx="256" cy="225" r="150" fill="none" stroke="url(#neonRim)" stroke-width="2.5" stroke-opacity="0.55"/>
+  <circle cx="256" cy="225" r="176" fill="none" stroke="#00d2ff" stroke-width="1" stroke-dasharray="8 10" stroke-opacity="0.4"/>
+
+  <!-- Shoulders / Tech Hoodie -->
+  <path d="M88 512 C96 392 162 344 256 344 C350 344 416 392 424 512 Z" fill="url(#jacketGrad)" stroke="url(#neonRim)" stroke-width="3"/>
+  <path d="M188 352 L256 430 L324 352" fill="none" stroke="#00d2ff" stroke-width="2.5" stroke-opacity="0.65"/>
+  <path d="M210 348 L256 404 L302 348" fill="#120c2c"/>
+
+  <!-- Neck -->
+  <rect x="224" y="294" width="64" height="68" rx="28" fill="url(#skinGrad)"/>
+
+  <!-- Ears -->
+  <ellipse cx="174" cy="226" rx="14" ry="24" fill="#d9a58c"/>
+  <ellipse cx="338" cy="226" rx="14" ry="24" fill="#e6b79f"/>
+
+  <!-- Head -->
+  <rect x="178" y="128" width="156" height="186" rx="76" fill="url(#skinGrad)"/>
+
+  <!-- Hair -->
+  <path d="M174 206 C172 132 212 96 260 98 C318 100 346 142 338 206 C332 172 308 156 264 156 C214 156 184 176 174 206 Z" fill="url(#hairGrad)"/>
+  <path d="M192 134 C228 104 294 104 326 142" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-opacity="0.55"/>
+
+  <!-- Minimal Glasses with Neon Reflection -->
+  <g stroke="#00d2ff" stroke-width="3" fill="rgba(16, 12, 44, 0.25)">
+    <rect x="194" y="196" width="52" height="36" rx="10"/>
+    <rect x="266" y="196" width="52" height="36" rx="10"/>
+    <line x1="246" y1="212" x2="266" y2="212"/>
+  </g>
+  <!-- Eyes -->
+  <circle cx="220" cy="214" r="5" fill="#181230"/>
+  <circle cx="292" cy="214" r="5" fill="#181230"/>
+  <circle cx="222" cy="212" r="1.8" fill="#67e8f9"/>
+  <circle cx="294" cy="212" r="1.8" fill="#67e8f9"/>
+
+  <!-- Eyebrows & Confident Smile -->
+  <path d="M202 184 Q220 177 238 184" fill="none" stroke="#1e163d" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M274 184 Q292 177 310 184" fill="none" stroke="#1e163d" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M234 262 Q256 276 278 262" fill="none" stroke="#9e6450" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Floating Code Accent -->
+  <g font-family="monospace" font-size="16" font-weight="bold">
+    <text x="58" y="114" fill="#a78bfa" opacity="0.8">&lt;/&gt;</text>
+    <text x="412" y="128" fill="#00d2ff" opacity="0.8">{ }</text>
+    <text x="72" y="400" fill="#00d2ff" opacity="0.6">PY</text>
+    <text x="408" y="400" fill="#a78bfa" opacity="0.6">JS</text>
+  </g>
+</svg>
